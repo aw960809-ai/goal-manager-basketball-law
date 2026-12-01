@@ -1,15 +1,15 @@
 {
   "meta": {
-    "updatedAt": "2026-11-30T12:25:21.786048+00:00",
+    "updatedAt": "2026-12-01T17:29:52.279553+00:00",
     "sources": 4,
     "events": 38,
     "ok": 3,
     "failed": 5,
     "errors": [
       "curl: (28) Connection timed out after 10002 milliseconds",
-      "curl: (28) Connection timed out after 10001 milliseconds",
       "curl: (28) Connection timed out after 10002 milliseconds",
       "curl: (28) Connection timed out after 10002 milliseconds",
+      "curl: (28) Connection timed out after 10000 milliseconds",
       "curl: (28) Connection timed out after 10002 milliseconds"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
@@ -20,8 +20,8 @@
     "failedSources": 1,
     "rejectedItems": 0,
     "fetchFailedItems": 5,
-    "skippedPast": 12,
-    "fitFiltered": 17,
+    "skippedPast": 13,
+    "fitFiltered": 16,
     "semanticDuplicates": 0,
     "retiredThisRun": 27,
     "revivedThisRun": 0,
@@ -288,7 +288,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "123",
-        "fetchedAt": "2026-11-30T12:25:08.735719+00:00"
+        "fetchedAt": "2026-12-01T17:29:39.878854+00:00"
       },
       "fitScore": 52,
       "fitTier": "中適配",
@@ -312,14 +312,14 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-11-30T09:58:09.050910+00:00",
-      "lastSeen": "2026-11-30T12:25:21.785517+00:00",
+      "lastSeen": "2026-12-01T17:29:52.278994+00:00",
       "missCount": 0,
       "needsReview": false
     },
     {
       "id": "auto-tgpi-overseas1830",
       "title": "青年百億海外圓夢基金計畫｜海外翱翔組18–30歲",
-      "date": "2026-11-30",
+      "date": "2026-12-10",
       "time": "",
       "scope": "海外／國際",
       "type": "語言／國際",
@@ -330,9 +330,9 @@
       "team": false,
       "available": true,
       "source": "教育部青年發展署｜青年百億海外圓夢基金計畫",
-      "statusText": "海外翱翔組官方申請窗口；本輪截止 2026-11-30",
+      "statusText": "海外翱翔組官方申請窗口；本輪截止 2026-12-10",
       "government": true,
-      "deadline": "2026-11-30",
+      "deadline": "2026-12-10",
       "eventEndDate": "",
       "location": "海外／依各圓夢機會",
       "organizer": "教育部青年發展署",
@@ -341,7 +341,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "pathfinder_official",
-        "fetchedAt": "2026-11-30T12:25:20.644210+00:00"
+        "fetchedAt": "2026-12-01T17:29:50.935194+00:00"
       },
       "fitScore": 98,
       "fitTier": "高適配",
@@ -364,7 +364,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-10-30T07:14:59.958320+00:00",
-      "lastSeen": "2026-11-30T12:25:21.785517+00:00",
+      "lastSeen": "2026-12-01T17:29:52.278994+00:00",
       "missCount": 0,
       "needsReview": false
     },
@@ -393,7 +393,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-11-30T12:25:21.777942+00:00"
+        "fetchedAt": "2026-12-01T17:29:52.271127+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -415,7 +415,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-11-30T12:25:21.785517+00:00",
+      "lastSeen": "2026-12-01T17:29:52.278994+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
