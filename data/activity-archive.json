@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "meta": {
     "kind": "activity",
-    "updatedAt": "2026-12-10T15:28:23.619285+00:00",
+    "updatedAt": "2026-12-10T17:22:10.044636+00:00",
     "count": 34,
     "retiredThisRun": 27,
     "revivedThisRun": 0,
-    "retiredTotal": 1883,
+    "retiredTotal": 1910,
     "revivedTotal": 0,
     "retainedOnFailure": 29,
     "carriedMissing": 1,
-    "needsReview": 0,
+    "needsReview": 1,
     "policy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive"
   },
   "archive": [
