@@ -1,16 +1,16 @@
 {
   "meta": {
-    "updatedAt": "2026-12-18T06:42:48.505785+00:00",
+    "updatedAt": "2026-12-18T08:53:35.224372+00:00",
     "sources": 4,
     "events": 38,
     "ok": 3,
     "failed": 5,
     "errors": [
-      "curl: (28) Connection timed out after 10002 milliseconds",
-      "curl: (28) Connection timed out after 10002 milliseconds",
-      "curl: (28) Connection timed out after 10002 milliseconds",
-      "curl: (28) Connection timed out after 10002 milliseconds",
-      "curl: (28) Connection timed out after 10001 milliseconds"
+      "curl: (28) Connection timed out after 10001 milliseconds",
+      "curl: (28) Connection timed out after 10001 milliseconds",
+      "curl: (28) Connection timed out after 10001 milliseconds",
+      "curl: (28) Connection timed out after 10003 milliseconds",
+      "curl: (28) Connection timed out after 10002 milliseconds"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
@@ -288,7 +288,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "124",
-        "fetchedAt": "2026-12-18T06:42:29.306371+00:00"
+        "fetchedAt": "2026-12-18T08:53:14.482440+00:00"
       },
       "fitScore": 68,
       "fitTier": "中適配",
@@ -311,7 +311,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-12-09T12:53:06.528799+00:00",
-      "lastSeen": "2026-12-18T06:42:48.505151+00:00",
+      "lastSeen": "2026-12-18T08:53:35.223731+00:00",
       "missCount": 0,
       "needsReview": false
     },
@@ -338,7 +338,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "123",
-        "fetchedAt": "2026-12-18T06:42:33.571765+00:00"
+        "fetchedAt": "2026-12-18T08:53:18.850576+00:00"
       },
       "fitScore": 52,
       "fitTier": "中適配",
@@ -362,7 +362,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-11-30T09:58:09.050910+00:00",
-      "lastSeen": "2026-12-18T06:42:48.505151+00:00",
+      "lastSeen": "2026-12-18T08:53:35.223731+00:00",
       "missCount": 0,
       "needsReview": false
     },
@@ -391,7 +391,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-18T06:42:48.497602+00:00"
+        "fetchedAt": "2026-12-18T08:53:35.215669+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -413,7 +413,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-18T06:42:48.505151+00:00",
+      "lastSeen": "2026-12-18T08:53:35.223731+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
