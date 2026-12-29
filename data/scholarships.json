@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-28T08:14:36+00:00",
+    "updatedAt": "2026-12-29T10:04:28+00:00",
     "sourceId": "thu_scholarship_official",
     "eligibilityDetail": {
       "detailCandidates": 0,
@@ -29,7 +29,7 @@
     "revivedThisRun": 0,
     "archiveCount": 116,
     "carriedMissing": 1,
-    "needsReview": 0,
+    "needsReview": 1,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive"
   },
   "scholarships": [
@@ -379,9 +379,9 @@
       "specialtyKind": "language",
       "eligibilityTarget": "general_student",
       "statusText": "東海官方外語能力獎勵；申請期限 2027-10-12",
-      "fetchedAt": "2026-12-28T08:14:36+00:00",
+      "fetchedAt": "2026-12-29T10:04:28+00:00",
       "firstSeen": "2026-09-10T14:37:26+00:00",
-      "lastSeen": "2026-12-28T08:14:36+00:00",
+      "lastSeen": "2026-12-29T10:04:28+00:00",
       "missCount": 0,
       "needsReview": false,
       "eligibilityVerified": true,
@@ -417,8 +417,8 @@
       "fetchedAt": "2026-12-27T09:29:43+00:00",
       "firstSeen": "2026-09-10T14:37:26+00:00",
       "lastSeen": "2026-12-27T09:29:43+00:00",
-      "missCount": 1,
-      "needsReview": false,
+      "missCount": 2,
+      "needsReview": true,
       "eligibilityVerified": true,
       "eligibilityEnrichmentVersion": 3
     },
