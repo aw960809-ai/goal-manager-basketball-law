@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "meta": {
     "kind": "scholarship",
-    "updatedAt": "2026-12-29T10:04:28+00:00",
+    "updatedAt": "2026-12-30T07:58:55+00:00",
     "count": 116,
     "retiredThisRun": 92,
     "revivedThisRun": 0,
-    "retiredTotal": 9691,
+    "retiredTotal": 9783,
     "revivedTotal": 2,
     "retainedOnFailure": 97,
-    "carriedMissing": 1,
+    "carriedMissing": 2,
     "needsReview": 1,
     "policy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive"
   },
